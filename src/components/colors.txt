@@ -1,0 +1,10 @@
+Background: bg-gray-900
+Cards: bg-gray-800
+Main Text: text-gray-200
+Secondary Text: text-gray-400
+Accent (buttons / highlights): text-blue-500 / bg-blue-500
+
+
+first netlify link
+https://stately-macaron-daa088.netlify.app/
+
